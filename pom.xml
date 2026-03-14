@@ -13,7 +13,8 @@
 
 	<groupId>sn.isi.l3gl.core</groupId>
 	<artifactId>product-core</artifactId>
-	<version>0.3.0</version>
+	<version>0.0.1-SNAPSHOT</version>
+	<!-- Version 0.0.1-SNAPSHOT : createProduct uniquement -->
 	<name>product-core</name>
 	<description>Module métier réutilisable pour la gestion de produits</description>
 
