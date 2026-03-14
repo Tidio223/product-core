@@ -22,4 +22,11 @@ public class ProductService {
     public List<Product> listProducts() {
         return repository.findAll();
     }
+
+    public Product updateQuantity(Long id, int quantity) {
+        Product product = repository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Produit introuvable avec l'id : " + id));
+        product.setQuantity(quantity);
+        return repository.save(product);
+    }
 }
